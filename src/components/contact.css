@@ -1,0 +1,75 @@
+
+.contact {
+  padding: 110px 30px;
+  background: #f8f9fb;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #172033;
+  margin: 15px 0;
+}
+
+.contact-description {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #667085;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-button:hover {
+  background: #1d4ed8;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.contact-links a {
+  color: #475467;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-links a:hover {
+  color: #2563eb;
+}
+
+@media (max-width: 600px) {
+  .contact {
+    padding: 75px 20px;
+  }
+
+  .contact h2 {
+    font-size: 32px;
+  }
+
+  .contact-description {
+    font-size: 15px;
+  }
+}
