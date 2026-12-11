@@ -30,16 +30,23 @@
 .contact-button {
   display: inline-block;
   padding: 13px 25px;
-  background: #2563eb;
+  background: #172033;
   color: #ffffff;
   text-decoration: none;
   border-radius: 5px;
+  font-family: "Inter", sans-serif;
   font-size: 14px;
   font-weight: 600;
 }
 
+.contact-button svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
 .contact-button:hover {
-  background: #1d4ed8;
+  background: #172033;
 }
 
 .contact-links {
@@ -47,6 +54,13 @@
   justify-content: center;
   gap: 25px;
   margin-top: 35px;
+  font-family: "Inter", sans-serif;
+}
+
+.contact-links svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
 }
 
 .contact-links a {

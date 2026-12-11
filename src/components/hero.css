@@ -55,6 +55,12 @@
   gap: 16px;
 }
 
+.hero-buttons svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
 .hero-buttons a {
   display: inline-block;
   padding: 14px 22px;

@@ -1,6 +1,7 @@
 
 import "./hero.css";
 import heroImage from "../assets/img/portfolio_image_1.png";
+import { MoveUpRight } from "lucide-react";
 
 const Hero = () => {
   return (
@@ -22,7 +23,7 @@ const Hero = () => {
 
           <div className="hero-buttons">
             <a href="#projects" className="hero-primary-btn">
-              View My Work <span>↗</span>
+              View My Work <MoveUpRight size={15} strokeWidth={3} />
             </a>
 
             <a href="#contact" className="hero-secondary-btn">

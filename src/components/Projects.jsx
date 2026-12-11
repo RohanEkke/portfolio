@@ -1,6 +1,7 @@
 
 import "./projects.css";
 import booknookImage from "../assets/img/booknook_img.png"
+import { MoveUpRight } from "lucide-react";
 
 
 const Projects = () => {
@@ -53,7 +54,7 @@ const Projects = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Live Website ↗
+                Live Website <MoveUpRight size={15} strokeWidth={3} />
               </a>
 
               <a
@@ -61,7 +62,7 @@ const Projects = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                GitHub ↗
+                GitHub <MoveUpRight size={15} strokeWidth={3} />
               </a>
             </div>
           </div>

@@ -66,6 +66,12 @@
   margin-left: 6px;
 }
 
+.contact-btn svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
 .menu-toggle {
   display: none;
   border: none;

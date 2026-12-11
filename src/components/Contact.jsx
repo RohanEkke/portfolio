@@ -1,5 +1,6 @@
 
-import "./Contact.css";
+import "./contact.css";
+import { MoveUpRight } from "lucide-react";
 
 const Contact = () => {
   return (
@@ -20,16 +21,16 @@ const Contact = () => {
           href="mailto:rohanekke10@gmail.com"
           className="contact-button"
         >
-          Say Hello ↗
+          Say Hello <MoveUpRight size={15} strokeWidth={3} />
         </a>
 
         <div className="contact-links">
           <a href="https://github.com/RohanEkke" target="_blank" rel="noopener noreferrer">
-            GitHub ↗
+            GitHub <MoveUpRight size={15} strokeWidth={3} />
           </a>
 
           <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-            LinkedIn ↗
+            LinkedIn <MoveUpRight size={15} strokeWidth={3} />
           </a>
         </div>
 

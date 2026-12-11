@@ -2,6 +2,7 @@
 import { useState } from "react";
 import "./header.css";
 import logo from "../assets/img/re-logo.png";
+import { MoveUpRight } from "lucide-react";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -36,7 +37,7 @@ const Header = () => {
             className="contact-btn"
             onClick={closeMenu}
           >
-            Contact Me <span>↗</span>
+            Contact Me <MoveUpRight size={15} strokeWidth={3} />
           </a>
         </nav>
 
