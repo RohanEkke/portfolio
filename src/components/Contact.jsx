@@ -29,7 +29,7 @@ const Contact = () => {
             GitHub <MoveUpRight size={15} strokeWidth={3} />
           </a>
 
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.linkedin.com/in/rohan-ekke-9b333926a/" target="_blank" rel="noopener noreferrer">
             LinkedIn <MoveUpRight size={15} strokeWidth={3} />
           </a>
         </div>
